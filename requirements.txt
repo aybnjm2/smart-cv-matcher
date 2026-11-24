@@ -1,0 +1,6 @@
+spacy
+sentence-transformers
+scikit-learn
+PyMuPDF
+python-docx
+streamlit
